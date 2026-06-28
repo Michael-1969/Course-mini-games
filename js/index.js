@@ -5,11 +5,11 @@ import * as size from './modules/sizeVertCard.js';
 
 
 document.addEventListener("DOMContentLoaded", () => {
+     
      func.isWebp();
      func.anchors();
 
     func.initMarquee(document.querySelector('.marquee__container'));
-    
       window.addEventListener('resize',(e) => {
 
          func.replacingLink(document.querySelector('.header__link'));
