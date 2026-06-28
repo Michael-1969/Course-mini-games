@@ -23,9 +23,9 @@
 			<svg display="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
 				<symbol id="close" xmlns="http://www.w3.org/2000/svg" class="bi bi-x" viewBox="0 0 12 12">
 					<path
-						d="M4.646 4.646a.5.5 0 0 1 .708 0L8 7.293l2.646-2.647a.5.5 0 0 1 .708.708L8.707 8l2.647 2.646a.5.5 0 0 1-.708.708L8 8.707l-2.646 2.647a.5.5 0 0 1-.708-.708L7.293 8 4.646 5.354a.5.5 0 0 1 0-.708z">
+						d="M4.646 4.646a.5.5 0 0 1 .708 0L8 7.293l2.646-2.647a.5.5 0 0 1 .708.708L8.707 8l2.647 2.646a.5.5 0 0 1-.708.708L8 8.707l-2.646 2.647a.5.5 0 0 1-.708-.708L7.293 8 4.646 5.354a.5.5 0 0 1 0-.708z"></path>
 				</symbol>
-				<symbol id="equally" width="64" height="64" viewBox="-3.5 2 32 32" version="1.1" xmlns="http://www.w3.org/2000/svg">
+				<symbol id="equally" viewBox="-5 -2 32 32" version="1.1" xmlns="http://www.w3.org/2000/svg">
 					<g id="SVGRepo_bgCarrier" stroke-width="0"></g>
 					<g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
 					<g id="SVGRepo_iconCarrier">
@@ -34,6 +34,7 @@
 					</g>
 				</symbol>
 			</svg>
+			<h1 class="hidden" aria-label="All mini-games">Mini games for kids and parents</h1>
 			<header class="header">
 				<div class="header__sticky-marquee">
 					<div class="container">
@@ -74,9 +75,7 @@
 				<div class="main__container-bg">
 					<div class="container main__container">
 						<div class="main__body">
-							<h1 class="main__caption hidden" aria-label="All mini-games">Mini games for kids and parents</h1>
 							<section class="about-games" id="about-games">
-								<!-- <div class="container"> -->
 								<div class="about-games__body">
 									<div class="about-games__content">
 										<h2 class="about-games__title title-games" aria-label="Описание игр для детей">Об&#160;играх</h2>
@@ -91,21 +90,23 @@
 										<div class="about-games__column">
 											<a href="#guess-number" class="about-games__link">
 												<article class="card-game">
-													<h3 class="sr-only" aria-label="Детские игры">Игра: Угадай число</h3>
+													<!-- <h3 class="sr-only" aria-label="Детские игры">Игра:Угадай число</h3> -->
 													<div class="card-game__cover-card bg-img-color bg-img-color--1">
 														<picture>
 															<source
 																srcset="
 																	./img/card-game/guess-number.webp    1x,
 																	./img/card-game/guess-number@2x.webp 2x,
-																	./img/card-game/guess-number@4x.webp 3x
+																	./img/card-game/guess-number@3x.webp 3x,
+																	./img/card-game/guess-number@4x.webp 4x
 																"
 																type="image/webp">
 															<source
 																srcset="
 																	./img/card-game/guess-number.png    1x,
 																	./img/card-game/guess-number@2x.png 2x,
-																	./img/card-game/guess-number@4x.png 3x
+																	./img/card-game/guess-number@3x.png 3x,
+																	./img/card-game/guess-number@4x.png 4x
 																"
 																type="image/png">
 															<img src="./img/card-game/guess-number.png" loading="lazy" alt="guess the number" class="card-game__img">
@@ -128,14 +129,16 @@
 																srcset="
 																	./img/card-game/rock-paper-scissors.webp    1x,
 																	./img/card-game/rock-paper-scissors@2x.webp 2x,
-																	./img/card-game/rock-paper-scissors@4x.webp 3x
+																	./img/card-game/rock-paper-scissors@3x.webp 3x,
+																	./img/card-game/rock-paper-scissors@4x.webp 4x
 																"
 																type="image/webp">
 															<source
 																srcset="
 																	./img/card-game/rock-paper-scissors.png    1x,
 																	./img/card-game/rock-paper-scissors@2x.png 2x,
-																	./img/card-game/rock-paper-scissors@4x.png 3x
+																	./img/card-game/rock-paper-scissors@3x.png 3x,
+																	./img/card-game/rock-paper-scissors@4x.png 4x
 																"
 																type="image/png">
 															<img src="./img/card-game/rock-paper-scissors.png" loading="lazy" alt="rock-paper-scissors" class="card-game__img">
@@ -160,14 +163,16 @@
 																srcset="
 																	./img/card-game/simple-arithmetic.webp    1x,
 																	./img/card-game/simple-arithmetic@2x.webp 2x,
-																	./img/card-game/simple-arithmetic@4x.webp 3x
+																	./img/card-game/simple-arithmetic@3x.webp 3x,
+																	./img/card-game/simple-arithmetic@4x.webp 4x
 																"
 																type="image/webp">
 															<source
 																srcset="
 																	./img/card-game/simple-arithmetic.png    1x,
 																	./img/card-game/simple-arithmetic@2x.png 2x,
-																	./img/card-game/simple-arithmetic@4x.png 3x
+																	./img/card-game/simple-arithmetic@3x.png 3x,
+																	./img/card-game/simple-arithmetic@4x.png 4x
 																"
 																type="image/png">
 															<img src="./img/card-game/simple-arithmetic.png" loading="lazy" alt="simple-arithmetic" class="card-game__img">
@@ -190,14 +195,16 @@
 																srcset="
 																	./img/card-game/simple-quiz.webp    1x,
 																	./img/card-game/simple-quiz@2x.webp 2x,
-																	./img/card-game/simple-quiz@4x.webp 3x
+																	./img/card-game/simple-quiz@3x.webp 3x,
+																	./img/card-game/simple-quiz@4x.webp 4x
 																"
 																type="image/webp">
 															<source
 																srcset="
 																	./img/card-game/simple-quiz.png    1x,
 																	./img/card-game/simple-quiz@2x.png 2x,
-																	./img/card-game/simple-quiz@4x.png 3x
+																	./img/card-game/simple-quiz@3x.png 3x,
+																	./img/card-game/simple-quiz@4x.png 4x
 																"
 																type="image/png">
 															<img src="./img/card-game/simple-quiz.png" loading="lazy" alt="simple-quiz" class="card-game__img">
@@ -222,14 +229,16 @@
 																srcset="
 																	./img/card-game/turn-text-over.webp    1x,
 																	./img/card-game/turn-text-over@2x.webp 2x,
-																	./img/card-game/turn-text-over@4x.webp 3x
+																	./img/card-game/turn-text-over@3x.webp 3x,
+																	./img/card-game/turn-text-over@4x.webp 4x
 																"
 																type="image/webp">
 															<source
 																srcset="
 																	./img/card-game/turn-text-over.png    1x,
 																	./img/card-game/turn-text-over@2x.png 2x,
-																	./img/card-game/turn-text-over@4x.png 3x
+																	./img/card-game/turn-text-over@3x.png 3x,
+																	./img/card-game/turn-text-over@4x.png 4x
 																"
 																type="image/png">
 															<img src="./img/card-game/turn-text-over.png" loading="lazy" alt="turn-text-over" class="card-game__img">
@@ -252,14 +261,16 @@
 																srcset="
 																	./img/card-game/random-color-generator.webp    1x,
 																	./img/card-game/random-color-generator@2x.webp 2x,
-																	./img/card-game/random-color-generator@4x.webp 3x
+																	./img/card-game/random-color-generator@3x.webp 3x,
+																	./img/card-game/random-color-generator@4x.webp 4x
 																"
 																type="image/webp">
 															<source
 																srcset="
 																	./img/card-game/random-color-generator.png    1x,
 																	./img/card-game/random-color-generator@2x.png 2x,
-																	./img/card-game/random-color-generator@4x.png 3x
+																	./img/card-game/random-color-generator@3x.png 3x,
+																	./img/card-game/random-color-generator@4x.png 4x
 																"
 																type="image/png">
 															<img
@@ -280,13 +291,12 @@
 										</div>
 									</div>
 								</div>
-								<!-- </div> -->
 							</section>
 							<section class="mini-games" id="mini-games">
 								<!-- <div class="container"> -->
 								<div class="mini-games__body">
 									<div class="mini-games__content">
-										<h3 class="mini-games__title title-games">Мини-игры</h3>
+										<h2 class="mini-games__title title-games" aria-label="Игры для детей">Мини-игры</h2>
 										<ul class="mini-games__cards flip-card">
 											<li class="mini-games__full-card flip-card__item" tabindex="0">
 												<div class="mini-games__inner flip-card__inner">
@@ -294,7 +304,7 @@
 														<div class="card-mini__content">
 															<div class="card-mini__container">
 																<div class="card-mini__rules-of-game">
-																	<h2 class="card-mini__title">Угадай число</h2>
+																	<h3 class="card-mini__title">Угадай число</h3>
 																	<div class="card-mini__description">
 																		<p>Попробуй угадать случайное число от&#160;1 до&#160;100.</p>
 																	</div>
@@ -310,14 +320,16 @@
 																	srcset="
 																		./img/card-game/guess-number.webp    1x,
 																		./img/card-game/guess-number@2x.webp 2x,
-																		./img/card-game/guess-number@4x.webp 3x
+																		./img/card-game/guess-number@3x.webp 3x,
+																		./img/card-game/guess-number@4x.webp 4x
 																	"
 																	type="image/webp">
 																<source
 																	srcset="
 																		./img/card-game/guess-number.png    1x,
 																		./img/card-game/guess-number@2x.png 2x,
-																		./img/card-game/guess-number@4x.png 3x
+																		./img/card-game/guess-number@3x.png 3x,
+																		./img/card-game/guess-number@4x.png 4x
 																	"
 																	type="image/png">
 																<img src="./img/card-game/guess-number.png" loading="lazy" alt="guess the number" class="card-mini__img">
@@ -336,7 +348,7 @@
 																	<h2 class="card-mini-game__title">Угадай число</h2>
 																</div>
 																<div class="guess-number">
-																	<h3 class="guess-number__title">Компьютер загадал число от&#160;1 до&#160;100.&#160; Ваша задача его угадать.</h3>
+																	<h3 class="guess-number__title">Компьютер загадал число от&#160;1 до&#160;100.<br>Ваша задача его угадать.</h3>
 																	<fieldset class="guess-number__field">
 																		<label for="guess-number-play" class="guess-number__label">Ваше число: </label>
 																		<input
@@ -377,7 +389,7 @@
 														<div class="card-mini__content">
 															<div class="card-mini__container">
 																<div class="card-mini__rules-of-game">
-																	<h2 class="card-mini__title card-mini__title--line-break">Простая арифметика</h2>
+																	<h3 class="card-mini__title card-mini__title--line-break">Простая арифметика</h3>
 																	<div class="card-mini__description">
 																		<p>Попробуй решить простые арифметические задачи.</p>
 																	</div>
@@ -393,14 +405,16 @@
 																	srcset="
 																		./img/card-game/simple-arithmetic.webp    1x,
 																		./img/card-game/simple-arithmetic@2x.webp 2x,
-																		./img/card-game/simple-arithmetic@4x.webp 3x
+																		./img/card-game/simple-arithmetic@3x.webp 3x,
+																		./img/card-game/simple-arithmetic@4x.webp 4x
 																	"
 																	type="image/webp">
 																<source
 																	srcset="
 																		./img/card-game/simple-arithmetic.png    1x,
 																		./img/card-game/simple-arithmetic@2x.png 2x,
-																		./img/card-game/simple-arithmetic@4x.png 3x
+																		./img/card-game/simple-arithmetic@3x.png 3x,
+																		./img/card-game/simple-arithmetic@4x.png 4x
 																	"
 																	type="image/png">
 																<img src="./img/card-game/simple-arithmetic.png" loading="lazy" alt="simple-arithmetic" class="card-mini__img">
@@ -472,7 +486,7 @@
 														<div class="card-mini__content">
 															<div class="card-mini__container">
 																<div class="card-mini__rules-of-game">
-																	<h2 class="card-mini__title">Переверни <span>текст</span></h2>
+																	<h3 class="card-mini__title">Переверни <span>текст</span></h3>
 																	<div class="card-mini__description">
 																		<p>Попробуй перевернуть слово, которое будет придуманно.</p>
 																	</div>
@@ -488,14 +502,16 @@
 																	srcset="
 																		./img/card-game/turn-text-over.webp    1x,
 																		./img/card-game/turn-text-over@2x.webp 2x,
-																		./img/card-game/turn-text-over@4x.webp 3x
+																		./img/card-game/turn-text-over@3x.webp 3x,
+																		./img/card-game/turn-text-over@4x.webp 4x
 																	"
 																	type="image/webp">
 																<source
 																	srcset="
 																		./img/card-game/turn-text-over.png    1x,
 																		./img/card-game/turn-text-over@2x.png 2x,
-																		./img/card-game/turn-text-over@4x.png 3x
+																		./img/card-game/turn-text-over@3x.png 3x,
+																		./img/card-game/turn-text-over@4x.png 4x
 																	"
 																	type="image/png">
 																<img src="./img/card-game/turn-text-over.png" loading="lazy" alt="guess the number" class="card-mini__img">
@@ -515,8 +531,8 @@
 																</div>
 																<div class="backwards">
 																	<h3 class="backwards__title">
-																		<span class="backwards__top">Компьютер придумывает слово.</span>
-																		<span class="backwards__bottom">Ваша задача написать слово задом наперед.</span>
+																		<span class="backwards__top">Компьютер задумал слово.</span>
+																		<span class="backwards__bottom">Написать слово задом наперед.</span>
 																	</h3>
 																	<div class="backwards__body">
 																		<fieldset class="backwards__word">
@@ -555,7 +571,7 @@
 														<div class="card-mini__content">
 															<div class="card-mini__container">
 																<div class="card-mini__rules-of-game">
-																	<h2 class="card-mini__title card-mini__title--line-break">Камень, ножницы, бумага</h2>
+																	<h3 class="card-mini__title card-mini__title--line-break">Камень, ножницы, бумага</h3>
 																	<div class="card-mini__description">
 																		<p>Сыграй в&#160;популярную игру против компьютера.</p>
 																	</div>
@@ -571,14 +587,16 @@
 																	srcset="
 																		./img/card-game/rock-paper-scissors.webp    1x,
 																		./img/card-game/rock-paper-scissors@2x.webp 2x,
-																		./img/card-game/rock-paper-scissors@4x.webp 3x
+																		./img/card-game/rock-paper-scissors@3x.webp 3x,
+																		./img/card-game/rock-paper-scissors@4x.webp 4x
 																	"
 																	type="image/webp">
 																<source
 																	srcset="
 																		./img/card-game/rock-paper-scissors.png    1x,
 																		./img/card-game/rock-paper-scissors@2x.png 2x,
-																		./img/card-game/rock-paper-scissors@4x.png 3x
+																		./img/card-game/rock-paper-scissors@3x.png 3x,
+																		./img/card-game/rock-paper-scissors@4x.png 4x
 																	"
 																	type="image/png">
 																<img src="./img/card-game/rock-paper-scissors.png" loading="lazy" alt="guess the number" class="card-mini__img">
@@ -611,15 +629,15 @@
 																					<fieldset class="draws__answer-options">
 																						<legend class="draws__text">Мои варианты</legend>
 																						<label class="draws__option">
-																							<input type="radio" class="draws__radio" name="radioGroup" value="Камень">
+																							<input type="radio" class="draws__radio" name="radioGroupDraws" value="Камень">
 																							<span class="draws__help">Камень</span>
 																						</label>
 																						<label class="draws__option">
-																							<input type="radio" class="draws__radio" name="radioGroup" value="Ножницы">
+																							<input type="radio" class="draws__radio" name="radioGroupDraws" value="Ножницы">
 																							<span class="draws__help">Ножницы</span>
 																						</label>
 																						<label class="draws__option">
-																							<input type="radio" class="draws__radio" name="radioGroup" value="Бумага">
+																							<input type="radio" class="draws__radio" name="radioGroupDraws" value="Бумага">
 																							<span class="draws__help">Бумага</span>
 																						</label>
 																					</fieldset>
@@ -631,7 +649,7 @@
 																			</div>
 																			<fieldset class="draws__control btn-count">
 																				<button type="button" class="btn-count__click btn-count__minus" aria-label="Decrease">&#8722;</button>
-																				<input type="number" class="btn-count__quantity" value="1" min="1" max="5">
+																				<input type="number" id="quantity" class="btn-count__quantity" value="1" min="1" max="5">
 																				<button type="button" class="btn-count__click btn-count__plus" aria-label="Increase">&plus;</button>
 																				<button type="button" class="btn-count__play">Play</button>
 																			</fieldset>
@@ -649,7 +667,7 @@
 														<div class="card-mini__content">
 															<div class="card-mini__container">
 																<div class="card-mini__rules-of-game">
-																	<h2 class="card-mini__title card-mini__title--line-break">Простая викторина</h2>
+																	<h3 class="card-mini__title card-mini__title--line-break">Простая викторина</h3>
 																	<div class="card-mini__description">
 																		<p>Отвечай на&#160;вопросы викториныс вариантами ответов.</p>
 																	</div>
@@ -665,14 +683,16 @@
 																	srcset="
 																		./img/card-game/simple-quiz.webp    1x,
 																		./img/card-game/simple-quiz@2x.webp 2x,
-																		./img/card-game/simple-quiz@4x.webp 3x
+																		./img/card-game/simple-quiz@3x.webp 3x,
+																		./img/card-game/simple-quiz@4x.webp 4x
 																	"
 																	type="image/webp">
 																<source
 																	srcset="
 																		./img/card-game/simple-quiz.png    1x,
 																		./img/card-game/simple-quiz@2x.png 2x,
-																		./img/card-game/simple-quiz@4x.png 3x
+																		./img/card-game/simple-quiz@3x.png 3x,
+																		./img/card-game/simple-quiz@4x.png 4x
 																	"
 																	type="image/png">
 																<img src="./img/card-game/simple-quiz.png" loading="lazy" alt="guess the number" class="card-mini__img">
@@ -709,15 +729,15 @@
 																					<fieldset class="slider-quiz__answer-options">
 																						<legend class="slider-quiz__text">Варианты ответов</legend>
 																						<label class="slider-quiz__option">
-																							<input type="radio" class="slider-quiz__radio" name="radioGroup" checked>
+																							<input type="radio" class="slider-quiz__radio" name="radioGroupQuiz" checked>
 																							<span class="slider-quiz__help">Что-то</span>
 																						</label>
 																						<label class="slider-quiz__option">
-																							<input type="radio" class="slider-quiz__radio" name="radioGroup">
+																							<input type="radio" class="slider-quiz__radio" name="radioGroupQuiz">
 																							<span class="slider-quiz__help">Что-то</span>
 																						</label>
 																						<label class="slider-quiz__option">
-																							<input type="radio" class="slider-quiz__radio" name="radioGroup">
+																							<input type="radio" class="slider-quiz__radio" name="radioGroupQuiz">
 																							<span class="slider-quiz__help">Что-то</span>
 																						</label>
 																					</fieldset>
@@ -759,7 +779,7 @@
 														<div class="card-mini__content">
 															<div class="card-mini__container">
 																<div class="card-mini__rules-of-game">
-																	<h2 class="card-mini__title card-mini__title--line-break">Генератор случайных цветов</h2>
+																	<h3 class="card-mini__title card-mini__title--line-break">Генератор случайных цветов</h3>
 																	<div class="card-mini__description">
 																		<p>Игра, в&#160;которой при&#160;клике на&#160;кнопку фон страницы меняется на&#160;случайный.</p>
 																	</div>
@@ -775,14 +795,16 @@
 																	srcset="
 																		./img/card-game/random-color-generator.webp    1x,
 																		./img/card-game/random-color-generator@2x.webp 2x,
-																		./img/card-game/random-color-generator@4x.webp 3x
+																		./img/card-game/random-color-generator@3x.webp 3x,
+																		./img/card-game/random-color-generator@4x.webp 4x
 																	"
 																	type="image/webp">
 																<source
 																	srcset="
 																		./img/card-game/random-color-generator.png    1x,
 																		./img/card-game/random-color-generator@2x.png 2x,
-																		./img/card-game/random-color-generator@4x.png 3x
+																		./img/card-game/random-color-generator@3x.png 3x,
+																		./img/card-game/random-color-generator@4x.png 4x
 																	"
 																	type="image/png">
 																<img src="./img/card-game/random-color-generator.png" loading="lazy" alt="guess the number" class="card-mini__img">
@@ -802,8 +824,8 @@
 																</div>
 																<div class="random-color">
 																	<h3 class="random-color__title">
-																		<span class="random-color__top">Жми на&#160;квадратик&#8230;</span>
-																		<span class="random-color__bottom">Получишь результатик!!!</span>
+																		<span class="random-color__top">Жми на&#160;квадрат&#8230;</span>
+																		<span class="random-color__bottom">Получишь результат!!!</span>
 																	</h3>
 																	<div class="random-color__body">
 																		<div class="random-color__square"></div>
