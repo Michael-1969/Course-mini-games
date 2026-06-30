@@ -4,6 +4,8 @@ import * as func from './modules/mobile.js';
 import * as size from './modules/sizeVertCard.js';
 
 
+
+
 document.addEventListener("DOMContentLoaded", () => {
      
      func.isWebp();
@@ -23,7 +25,7 @@ document.addEventListener("DOMContentLoaded", () => {
           
          if(Number(window.innerWidth) <= Number(767.00) || window.screen.width <= Number(767.00))
          {
-            console.log(window.innerWidth,' ',parseInt(window.screen.width * 0.762));
+          //  console.log(window.innerWidth,' ',parseInt(window.screen.width * 0.762));
             size.sizeCard();
          }
            
